@@ -1,0 +1,28 @@
+[
+  {
+    "repo": "https://github.com",
+    "date": "2026-12-07",
+    "overall_score": 8.4,
+    "checks": {
+      "Code-Review": 10,
+      "Maintained": 10,
+      "CII-Best-Practices": 5,
+      "License": 10,
+      "Signed-Releases": 8
+    },
+    "osv_vuln_count": 14
+  },
+  {
+    "repo": "https://github.com",
+    "date": "2026-12-07",
+    "overall_score": 8.1,
+    "checks": {
+      "Code-Review": 10,
+      "Maintained": 10,
+      "CII-Best-Practices": 5,
+      "License": 10,
+      "Signed-Releases": 8
+    },
+    "osv_vuln_count": 7
+  }
+]
